@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Junxian Wang — Photographs</title>
-<meta name="description" content="Street photographs by Junxian (Matthew) Wang.">
+<title>Junxian Wang — Photojournalist & Documentary Photographer</title>
+<meta name="description" content="Photojournalism, documentary photography and reporting by Junxian (Matthew) Wang, based in Berkeley, California.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -265,6 +265,49 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .work-item:hover .work-figure img{transform:none}
 }
 
+
+/* ---------- editorial portfolio and reporting ---------- */
+.nav-links{gap:clamp(14px,1.6vw,25px)}
+.nav-links a{letter-spacing:.075em;font-size:12px}
+.intro{max-width:1480px;margin:auto;padding:clamp(30px,5vw,65px) var(--gut) clamp(28px,4vw,48px);
+  display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;align-items:end}
+.intro h1{font-family:var(--serif);font-size:clamp(35px,5.6vw,76px);font-weight:300;line-height:1.02;letter-spacing:-.035em;margin:0}
+.intro .intro-copy{font-family:var(--serif);font-size:clamp(18px,1.6vw,23px);line-height:1.45;color:#3a3a37;margin:0;max-width:36ch}
+.intro-links{display:flex;flex-wrap:wrap;gap:20px;margin-top:15px}
+.inline-link{font-family:var(--mono);font-size:12px;letter-spacing:.07em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.selected{max-width:1480px;margin:0 auto;padding:0 var(--gut) 20px}
+.selected-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,46px) clamp(14px,2vw,28px)}
+.selected-grid figure{margin:0;min-width:0}
+.selected-grid button{display:block;width:100%;padding:0;text-align:left}
+.selected-grid img{width:100%;aspect-ratio:3/2;object-fit:contain;background:#efefeb}
+.selected-grid button:hover img{opacity:.88}
+.selected-grid .ph{width:100%;aspect-ratio:3/2}
+.selected-grid figcaption{margin-top:10px;line-height:1.4}
+.selected-grid .cap{font-size:15px;margin:0}
+.selected-grid .meta{display:inline-block;letter-spacing:.055em;font-size:11px;margin-top:5px}
+.selected-grid .meta:hover{text-decoration:underline;text-underline-offset:3px}
+.section-rule{max-width:1480px;margin:clamp(36px,6vw,78px) auto 0;padding:0 var(--gut)}
+.section-rule h2{margin:0;padding:22px 0 0;border-top:1px solid var(--hair);font-family:var(--serif);font-weight:300;font-size:clamp(28px,4vw,48px);line-height:1.1}
+.report-list{max-width:1480px;margin:0 auto;padding:10px var(--gut) 50px}
+.report-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.7fr);gap:24px;padding:25px 0;border-top:1px solid var(--hair)}
+.report-item:last-of-type{border-bottom:1px solid var(--hair)}
+.report-item h2,.report-item h3{font-family:var(--serif);font-weight:400;margin:0 0 9px;font-size:clamp(24px,3vw,38px);line-height:1.15}
+.report-item h2 a:hover,.report-item h3 a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.report-item p{margin:0 0 13px;max-width:64ch;color:#484843;font-family:var(--serif);font-size:18px;line-height:1.45}
+.report-item .meta{display:block;margin-bottom:5px}
+.report-list>.inline-link{display:inline-block;margin-top:22px}
+.proj-head .publication{margin:18px 0 0;padding:12px 0;border-top:1px solid var(--hair);max-width:55ch}
+.row figure{background:transparent}
+.row img,.singles img{aspect-ratio:auto 3/2;background:#eeeeea}
+.cap{max-width:100%;color:#4a4a45}
+.lb{padding-bottom:100px}
+.lb img{max-height:calc(100dvh - 155px)}
+.lb-description{position:absolute;bottom:47px;left:12%;right:12%;text-align:center;font-family:var(--serif);font-size:16px;line-height:1.3;margin:0}
+.lb-count{bottom:15px}
+.about-text .inline-link{display:inline-block;line-height:1.6}
+@media (max-width:1100px){.nav-links{gap:14px}.nav-links a{font-size:11px;letter-spacing:.04em}}
+@media (max-width:960px){.nav{align-items:center}.nav-burger{display:flex;flex-direction:column;gap:5px;width:24px}.nav-burger span{height:1px;background:var(--ink);width:100%}.nav-links{position:fixed;inset:64px 0 auto 0;background:var(--paper);flex-direction:column;align-items:flex-start;gap:20px;padding:24px var(--gut) 32px;border-bottom:1px solid var(--hair);display:none}.nav-links.open{display:flex}.nav-links a{font-size:15px}.selected-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.intro{grid-template-columns:1fr;gap:14px}.selected-grid{grid-template-columns:1fr;gap:28px}.report-item{grid-template-columns:1fr;gap:8px}.lb-description{left:5%;right:5%;font-size:14px}.lb img{max-height:calc(100dvh - 185px)}}
 </style>
 </head>
 <body>
@@ -272,30 +315,33 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
-  <a class="nav-name" href="#/photographs" id="navName"></a>
+  <a class="nav-name" href="#/selected" id="navName"></a>
 
   <button class="nav-burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">
     <span></span><span></span>
   </button>
 
   <nav class="nav-links" id="navLinks">
-    <a href="#/photographs" data-nav="photographs"></a>
+    <a href="#/selected" data-nav="selected"></a>
     <a href="#/journalism" data-nav="journalism"></a>
+    <a href="#/reporting" data-nav="reporting"></a>
+    <a href="#/photographs" data-nav="photographs"></a>
     <a href="#/video" data-nav="video"></a>
     <a href="#/about" data-nav="about"></a>
     <a href="#/contact" data-nav="contact"></a>
   </nav>
 </header>
 
-<main id="main"></main>
+<main id="main" tabindex="-1"></main>
 
 <footer class="foot"><p id="footText"></p></footer>
 
-<div class="lb" id="lb" hidden>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photograph viewer" hidden>
   <button class="lb-close" id="lbClose" type="button" aria-label="Close">&times;</button>
   <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous">&#8249;</button>
   <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next">&#8250;</button>
   <img id="lbImg" alt="">
+  <p class="lb-description" id="lbDescription"></p>
   <p class="lb-count" id="lbCount"></p>
 </div>
 
@@ -319,7 +365,7 @@ const SITE = {
   footer:    "All photographs © 2026 Junxian Wang",
 
   // ABOUT page — each | starts a new paragraph / 每个 | 分一段
-  bio: "Junxian (Matthew) Wang is a street and documentary photographer based in Berkeley, California.|Originally from China, he has been photographing since the end of 2023, capturing everyday life, culture and emotion through candid imagery, and working mainly in diverse urban settings across the world. His work highlights the beauty in ordinary moments and reflects local identities. Currently building a portfolio for exhibition and publication.|He is a graduate student in photojournalism at the UC Berkeley Graduate School of Journalism.",
+  bio: "Junxian (Matthew) Wang is a photojournalist and documentary photographer based in Berkeley, California, and a graduate student at the UC Berkeley Graduate School of Journalism.|His reporting for Emeryville Today covers transportation, local government and the communities affected by public policy. His personal photography explores everyday life and the relationships between people and urban spaces across different cultures.|Originally from China, he works in English, Mandarin Chinese and Japanese.",
 
   aboutImage: "about.jpg",                            // the photo on the About page
 
@@ -414,17 +460,19 @@ const JOURNALISM = [
     title: "Regional Transit Measure Watch Party",
     place: "San Francisco, CA",
     year:  "November 3, 2026",               // ← 对不对？不对就改
-    cover: "rtm-01.jpg",
-    note:  "Transit workers and advocates watch the returns on election night.",
-    text:  "Public transit workers and advocates gathered at The Cordial in San Francisco to eat, drink and watch the results of the Regional Transit Measure (RTM) and the national midterm elections. The watch party was hosted by the urban policy group SPUR. RTM is a half-cent sales tax for 14 years in Alameda, Contra Costa, San Mateo and Santa Clara counties and a one-cent tax in San Francisco. The Connect Bay Area tax would generate about $980 million annually. [Read more.](https://emeryvilletoday.com/2026/11/06/bay-area-transit-agencies-celebrate-rtms-passage-with-toasts-cheers-sighs-of-relief/)",
+    cover: "rtm-04.jpg",
+    publication: "Emeryville Today · Reporting with Weslan Hansen; photographs by Junxian Wang",
+    publicationURL: "https://emeryvilletoday.com/2026/11/06/bay-area-transit-agencies-celebrate-rtms-passage-with-toasts-cheers-sighs-of-relief/",
+    note:  "Published election-night coverage of the Bay Area’s regional transit measure.",
+    text:  "Public transit workers and advocates gathered at The Cordial in San Francisco to eat, drink and watch the results of the Regional Transit Measure (RTM) and the national midterm elections. The watch party was hosted by the urban policy group SPUR. RTM is a half-cent sales tax for 14 years in Alameda, Contra Costa, San Mateo and Santa Clara counties and a one-cent tax in San Francisco. The Connect Bay Area tax would generate about $980 million annually.",
     photos: [
-      { file: "rtm-01.jpg", caption: "SPUR’s transportation policy director, Laura Tolkoff, gives the winning speech at the party." },
-      { file: "rtm-02.jpg", caption: "Dane Willette, a field organizer for the Connect Bay Area campaign, wears all kinds of badges and stickers related to the midterm election." },
-      { file: "rtm-03.jpg", caption: "RTM supporters at the victory party with their campaign shirts." },
-      { file: "rtm-04.jpg", caption: "Alfred Twu, an active supporter and advocate for the RTM, attended the party with a pro-RTM sign." },
-      { file: "rtm-05.jpg", caption: "Rebecca Saltzman, former director of BART, talks to Alfred Twu." },
-      { file: "rtm-06.jpg", caption: "RTM supporters celebrate the election results." },
-      { file: "rtm-07.jpg", caption: "Laura Tolkoff, SPUR transportation policy director, raises a glass in the middle of the group. Bearded and standing behind her is Jeff Cretan, Connect Bay Area spokesperson." }
+      { file: "rtm-01.jpg", caption: "Laura Tolkoff, SPUR’s transportation policy director, addresses supporters at The Cordial in San Francisco on election night, November 3, 2026." },
+      { file: "rtm-02.jpg", caption: "Dane Willette, a field organizer for the Connect Bay Area campaign, wears campaign buttons and stickers on election night in San Francisco, November 3, 2026." },
+      { file: "rtm-03.jpg", caption: "Supporters wearing campaign shirts gather at the Measure RTM watch party in San Francisco on November 3, 2026." },
+      { file: "rtm-04.jpg", caption: "Alfred Twu holds a sign supporting Measure RTM at the election-night watch party in San Francisco on November 3, 2026." },
+      { file: "rtm-05.jpg", caption: "Rebecca Saltzman, a former BART director, speaks with Alfred Twu at the watch party in San Francisco on November 3, 2026." },
+      { file: "rtm-06.jpg", caption: "Measure RTM supporters celebrate election returns at The Cordial in San Francisco on November 3, 2026." },
+      { file: "rtm-07.jpg", caption: "Laura Tolkoff, SPUR’s transportation policy director, raises a glass with Measure RTM supporters in San Francisco on November 3, 2026. Behind her is Jeff Cretan, Connect Bay Area spokesperson." }
     ]
   },
 
@@ -435,27 +483,27 @@ const JOURNALISM = [
     year:  "2025",
     cover: "doc-01.jpg",
     note:  "Two major protests in Denver, Colorado, first half of 2025.",
-    text:  "A documentary project focusing on two major protests in Denver, Colorado, in the first half of 2025.",
+    text:  "Photographs from two demonstrations in Denver in the first half of 2025, documenting public expressions of opposition to the Trump administration and its policies.",
     photos: [
-      "doc-01.jpg",
-      "doc-02.jpg",
-      "doc-03.jpg",
-      "doc-04.jpg",
-      "doc-05.jpg",
-      "doc-06.jpg",
-      "doc-07.jpg",
-      "doc-08.jpg"
+      { file: "doc-01.jpg", caption: "A demonstrator sits on the grass with a sign urging people to contact their representatives, Denver, 2025." },
+      { file: "doc-02.jpg", caption: "Demonstrators gather near the Colorado State Capitol, Denver, 2025." },
+      { file: "doc-03.jpg", caption: "Demonstrators carry signs through downtown Denver, 2025." },
+      { file: "doc-04.jpg", caption: "A demonstrator addresses the crowd through a megaphone, Denver, 2025." },
+      { file: "doc-05.jpg", caption: "An American flag hangs above the grounds near a gathering of demonstrators, Denver, 2025." },
+      { file: "doc-06.jpg", caption: "Demonstrators carry signs critical of federal government policies, Denver, 2025." },
+      { file: "doc-07.jpg", caption: "A demonstrator holds a Ukrainian flag among protesters, Denver, 2025." },
+      { file: "doc-08.jpg", caption: "A demonstrator looks at a phone while holding a handwritten sign, Denver, 2025." }
     ]
   },
 
   {
     id: "cal-football",
-    title: "Cal Football Game",
+    title: "Game Day at Berkeley",
     place: "Berkeley, CA",
     year:  "September 19, 2026",
     cover: "cal-01.jpg",
-    note:  "Cal 49, Wagner 7.",
-    text:  "Cal 49, Wagner 7.",
+    note:  "The atmosphere, traditions and spectators of a Cal football game.",
+    text:  "Scenes from Cal’s 49–7 win over Wagner on September 19, 2026, in Berkeley, California.",
 
     // 视频（可选）—— 把下面这段前的 // 删掉就生效。四种只填一种。
     // 这个字段可以加在任何一个项目里，视频显示在照片上方。
@@ -468,12 +516,12 @@ const JOURNALISM = [
     //   caption:  "Halftime, Memorial Stadium"
     // },
     photos: [
-      "cal-01.jpg",
-      "cal-02.jpg",
-      "cal-03.jpg",
-      "cal-04.jpg",
-      "cal-05.jpg",
-      "cal-06.jpg"
+      { file: "cal-01.jpg", caption: "A Cal player stands near the midfield logo in Berkeley on September 19, 2026." },
+      { file: "cal-02.jpg", caption: "Cal’s cheer squad lines up on game day in Berkeley on September 19, 2026." },
+      { file: "cal-03.jpg", caption: "Members of Cal’s marching band perform at the stadium in Berkeley on September 19, 2026." },
+      { file: "cal-04.jpg", caption: "Cal and Wagner face off on the field in Berkeley on September 19, 2026." },
+      { file: "cal-05.jpg", caption: "A Cal player kicks a football at the stadium in Berkeley on September 19, 2026." },
+      { file: "cal-06.jpg", caption: "Cal fans cheer in the stands in Berkeley on September 19, 2026." }
     ]
   }
 
@@ -514,6 +562,56 @@ const VIDEOS = [
 
 ];
 
+/* ============================================================
+   REPORTING — published clips. Add new articles here.
+   ============================================================ */
+const REPORTING = [
+  {
+    title: "Emeryville gears up for construction that could tie up 40th Street for a couple years.",
+    date: "November 12, 2026",
+    role: "Reporting",
+    summary: "A look at the planned redesign of 40th Street and the concerns of residents, commuters and local business owners.",
+    url: "https://emeryvilletoday.com/2026/11/12/emeryville-gears-up-for-construction-that-could-tie-up-40th-street-for-a-couple-years/"
+  },
+  {
+    title: "Bay Area transit agencies celebrate RTM’s passage with toasts, cheers, sighs of relief",
+    date: "November 6, 2026",
+    role: "Co-reporting and photography",
+    credit: "With Weslan Hansen",
+    summary: "Election-night coverage of the regional transit measure, including the reactions of campaigners, riders and transit officials.",
+    url: "https://emeryvilletoday.com/2026/11/06/bay-area-transit-agencies-celebrate-rtms-passage-with-toasts-cheers-sighs-of-relief/",
+    story: "rtm-watch-party"
+  },
+  {
+    title: "AC Transit details route cuts that could happen next summer if ballot measure fails",
+    date: "October 16, 2026",
+    role: "Reporting",
+    summary: "Coverage of possible bus-service reductions and community concerns ahead of the regional transit funding vote.",
+    url: "https://emeryvilletoday.com/2026/10/16/ac-transit-details-route-cuts-that-could-happen-next-summer-if-ballot-measure-fails/"
+  }
+];
+const AUTHOR_URL = "https://emeryvilletoday.com/author/jwang/";
+
+/* Home page selection. Change the order or filenames here; captions below are
+   taken from the original collection entries. No new photographs are required. */
+const SELECTED = [
+  { file:"rtm-04.jpg", source:"rtm-watch-party" },
+  { file:"doc-01.jpg", source:"denver-protest" },
+  { file:"single-02.jpg", source:"__singles" },
+  { file:"single-01.jpg", source:"__singles" },
+  { file:"odyssey-02.jpg", source:"lingering-odyssey" },
+  { file:"cal-06.jpg", source:"cal-football" },
+  { file:"tokyo-07.jpg", source:"tokyo" },
+  { file:"doc-04.jpg", source:"denver-protest" },
+  { file:"single-07.jpg", source:"__singles" },
+  { file:"rtm-07.jpg", source:"rtm-watch-party" },
+  { file:"odyssey-01.jpg", source:"lingering-odyssey" },
+  { file:"single-03.jpg", source:"__singles" },
+  { file:"tokyo-01.jpg", source:"tokyo" },
+  { file:"odyssey-06.jpg", source:"lingering-odyssey" },
+  { file:"single-04.jpg", source:"__singles" }
+];
+
 /* ===== END OF EDITABLE BLOCK — site logic below, leave it alone ===== */
 
 /* 网站逻辑。除非要改功能，否则不用动这个文件。
@@ -524,8 +622,10 @@ const VIDEOS = [
 
   var IMG = "images/";
   var UI = {
-    photographs: "Photographs",      /* ← 换成 "Stills" 或 "Work" 只要改这一个词 */
-    journalism:  "Journalism",
+    selected:     "Selected Work",
+    photographs: "Personal Work",
+    journalism:  "Photojournalism",
+    reporting:   "Reporting",
     video:       "Video",
     about:       "About",
     contact:     "Contact"
@@ -575,8 +675,8 @@ const VIDEOS = [
     el.outerHTML = '<div class="ph' + cls + '">images/' + file + '</div>';
   };
 
-  function pic(file, alt, cls) {
-    return '<img src="' + IMG + esc(file) + '" alt="' + esc(alt || "") + '" loading="lazy" ' +
+  function pic(file, alt, cls, eager) {
+    return '<img src="' + IMG + esc(file) + '" alt="' + esc(alt || "") + '" ' + (eager ? 'loading="eager" fetchpriority="high" ' : 'loading="lazy" decoding="async" ') +
            'data-file="' + esc(file) + '" onerror="imgFail(this)" ' +
            (cls ? 'class="' + cls + '" ' : "") + '>';
   }
@@ -585,7 +685,7 @@ const VIDEOS = [
   function chrome() {
     navName.textContent = SITE.name;
     footTxt.textContent = SITE.footer;
-    ["photographs", "journalism", "video", "about", "contact"].forEach(function (k) {
+    ["selected", "journalism", "reporting", "photographs", "video", "about", "contact"].forEach(function (k) {
       document.querySelector('[data-nav="' + k + '"]').textContent = UI[k];
     });
   }
@@ -601,12 +701,51 @@ const VIDEOS = [
   };
 
   function findStory(id) {                 /* the lightbox needs any of the lists */
-    if (id === "__singles") return { photos: SINGLES };
+    if (id === "__singles") return { photos: SINGLES, title: "Street Photography", href: "#/singles" };
+    if (id === "__selected") return { photos: SELECTED.map(selectedPhoto) };
     for (var k in COLS) {
       var hit = COLS[k].filter(function (s) { return s.id === id; })[0];
       if (hit) return hit;
     }
     return null;
+  }
+
+  function selectedPhoto(item) {
+    var story = findStory(item.source);
+    var photo = story.photos.map(norm).find(function(p) { return p.file === item.file; });
+    var base = JOURNALISM.some(function(x) { return x.id === item.source; }) ? "journalism" : "project";
+    return { file:item.file, caption:photo.caption || story.place || "",
+      label:story.title, href:story.href || "#/" + base + "/" + item.source };
+  }
+
+  function reportingList() {
+    return '<div class="report-list">' + REPORTING.map(function(r) {
+      return '<article class="report-item"><div><span class="meta">Emeryville Today</span>' +
+        '<span class="meta">' + esc(r.date) + '</span><span class="meta">' + esc(r.role) + '</span></div>' +
+        '<div><h2><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.title) + '</a></h2>' +
+        (r.credit ? '<p>' + esc(r.credit) + '</p>' : '') + '<p>' + esc(r.summary) + '</p>' +
+        '<div class="intro-links"><a class="inline-link" target="_blank" rel="noopener" href="' + esc(r.url) + '">Read article →</a>' +
+        (r.story ? '<a class="inline-link" href="#/journalism/' + esc(r.story) + '">View photographs →</a>' : '') +
+        '</div></div></article>';
+    }).join("") + '<a class="inline-link" href="' + esc(AUTHOR_URL) + '" target="_blank" rel="noopener">All articles on Emeryville Today →</a></div>';
+  }
+
+  function pageReporting() {
+    return '<header class="proj-head"><h1>Reporting</h1><p class="lede">Published reporting on transportation, local government and community life in the Bay Area.</p></header>' + reportingList();
+  }
+
+  function pageSelected() {
+    return '<header class="intro"><h1>Photojournalism &amp;<br>documentary photography</h1><div>' +
+      '<p class="intro-copy">Junxian (Matthew) Wang is a photographer and journalist based in Berkeley, California, and a graduate student at UC Berkeley Journalism.</p>' +
+      '<div class="intro-links"><a class="inline-link" href="#/journalism">Photo essays →</a><a class="inline-link" href="#/reporting">Published reporting →</a></div></div></header>' +
+      '<section class="selected" aria-label="Selected photographs" data-project="__selected"><div class="selected-grid">' +
+      SELECTED.map(function(item,i) {
+        var p = selectedPhoto(item);
+        return '<figure data-i="' + i + '"><button type="button" aria-label="Enlarge photograph: ' + esc(p.caption) + '">' +
+          pic(p.file, p.caption || p.label, "", i < 3) + '</button><figcaption>' +
+          '<p class="cap">' + esc(p.caption) + '</p><a class="meta" href="' + esc(p.href) + '">' + esc(p.label) + ' →</a></figcaption></figure>';
+      }).join("") + '</div></section>' +
+      '<section aria-label="Published reporting"><div class="section-rule"><h2>Published reporting</h2></div>' + reportingList() + '</section>';
   }
 
   /* one slide of a cover carousel — falls back to a labelled placeholder */
@@ -639,8 +778,8 @@ const VIDEOS = [
     var singleFiles = SINGLES.map(norm).map(function (p) { return p.file; });
 
     return '<div class="gate">' +
-      gatePanel('#/project', 'Projects', projFiles) +
-      gatePanel('#/singles', 'Singles',  singleFiles) +
+      gatePanel('#/project', 'Documentary Projects', projFiles) +
+      gatePanel('#/singles', 'Street Photography',  singleFiles) +
     '</div>';
   }
 
@@ -649,7 +788,7 @@ const VIDEOS = [
     var photos = SINGLES.map(norm);
     return '<article data-project="__singles">' +
       '<header class="proj-head">' +
-        '<h1>Singles</h1>' +
+        '<h1>Street Photography</h1>' +
         '<p class="meta">' + photos.length + ' photographs</p>' +
       '</header>' +
       '<div class="singles rows">' +
@@ -682,7 +821,7 @@ const VIDEOS = [
   }
 
   function pageWork(base) {
-    return '<div class="work">' + COLS[base].map(function (s) {
+    return '<header class="proj-head"><h1>' + (base === 'journalism' ? 'Photojournalism' : 'Documentary Projects') + '</h1></header><div class="work">' + COLS[base].map(function (s) {
       var files = (s.photos || []).map(norm).map(function (p) { return p.file; });
       if (s.cover) {                                   /* cover leads, no duplicate */
         files = [s.cover].concat(files.filter(function (f) { return f !== s.cover; }));
@@ -806,7 +945,7 @@ const VIDEOS = [
       var slice = photos.slice(k, k + pat.n);
       rows += '<div class="row ' + pat.c + '">' + slice.map(function (ph) {
         var here = idx++;
-        return '<figure data-i="' + here + '">' + pic(ph.file, s.title) +
+        return '<figure data-i="' + here + '">' + pic(ph.file, ph.caption || s.title, '', here === 0) +
                (ph.caption ? '<figcaption class="cap">' + esc(ph.caption) + '</figcaption>' : "") +
                '</figure>';
       }).join("") + '</div>';
@@ -820,6 +959,7 @@ const VIDEOS = [
         '<p class="meta">' + esc(s.place) + ' &nbsp;·&nbsp; ' + esc(s.year || "") +
           ' &nbsp;·&nbsp; ' + photos.length + ' photographs' + '</p>' +
         (s.text ? '<p class="lede">' + rich(s.text) + '</p>' : "") +
+        (s.publication ? '<p class="meta publication">' + esc(s.publication) + ' · <a class="inline-link" href="' + esc(s.publicationURL) + '" target="_blank" rel="noopener">Published story →</a></p>' : '') +
       '</header>' +
       videoBlock(s.video) +
       '<div class="rows">' + rows + '</div>' +
@@ -841,6 +981,7 @@ const VIDEOS = [
              '<div class="about-text">' + paras +
                '<p class="meta" style="margin-top:26px">' +
                  '<a href="mailto:' + esc(SITE.email) + '">' + esc(SITE.email) + '</a></p>' +
+               '<p><a class="inline-link" href="#/reporting">Published reporting →</a></p>' +
                '<div class="cv">' + cv + '</div>' +
              '</div>' +
            '</div>';
@@ -857,26 +998,30 @@ const VIDEOS = [
   function route() {
     var h = location.hash.replace(/^#\/?/, "");
     var parts = h.split("/").filter(Boolean);
-    var page = parts[0] || "photographs";
-    if (page === "work") page = "photographs";      /* old links keep working */
+    var page = parts[0] || "selected";
+    if (page === "work") page = "selected";      /* old links keep working */
 
     stopCarousels();
-    if (page === "photographs")  main.innerHTML = pageGate();
+    if (!lb.hidden) closeLb();
+    if (page === "selected") main.innerHTML = pageSelected();
+    else if (page === "reporting") main.innerHTML = pageReporting();
+    else if (page === "photographs") main.innerHTML = pageGate();
     else if (page === "singles") main.innerHTML = pageSingles();
     else if (page === "video")   main.innerHTML = pageVideo();
     else if (page === "about")   main.innerHTML = pageAbout();
     else if (page === "contact") main.innerHTML = pageContact();
     else if (COLS[page] && parts[1]) main.innerHTML = pageProject(page, parts[1]);
     else if (COLS[page])         main.innerHTML = pageWork(page);
-    else { page = "photographs"; main.innerHTML = pageGate(); }
+    else { page = "selected"; main.innerHTML = pageSelected(); }
 
     /* which nav item lights up: project + singles both live under Photographs */
     var navKey = (page === "project" || page === "singles") ? "photographs" : page;
 
-    ["photographs", "journalism", "video", "about", "contact"].forEach(function (k) {
+    ["selected", "journalism", "reporting", "photographs", "video", "about", "contact"].forEach(function (k) {
       var a = document.querySelector('[data-nav="' + k + '"]');
       if (k === navKey) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
+    document.title = SITE.name + " — " + (UI[navKey] || "Photojournalist");
     if (page === "photographs" || (COLS[page] && !parts[1])) startCarousels();
     links.classList.remove("open");
     burger.setAttribute("aria-expanded", "false");
@@ -887,25 +1032,31 @@ const VIDEOS = [
   var lb = document.getElementById("lb"),
       lbImg = document.getElementById("lbImg"),
       lbCount = document.getElementById("lbCount"),
+      lbDescription = document.getElementById("lbDescription"),
+      previousFocus = null,
       cur = 0, list = [];
 
   function openLb(project, i) {
     var s = findStory(project);
     if (!s) return;
     list = s.photos.map(norm); cur = i; show();
+    previousFocus = document.activeElement;
     lb.hidden = false; document.body.style.overflow = "hidden";
+    document.getElementById("lbClose").focus();
   }
   function show() {
     if (!list.length) return;
     cur = (cur + list.length) % list.length;
     lbImg.src = IMG + list[cur].file;
+    lbImg.alt = list[cur].caption || "Photograph";
+    lbDescription.textContent = list[cur].caption || "";
     lbCount.textContent = (cur + 1) + " / " + list.length;
   }
-  function closeLb() { lb.hidden = true; lbImg.removeAttribute("src"); document.body.style.overflow = ""; }
+  function closeLb() { lb.hidden = true; lbImg.removeAttribute("src"); document.body.style.overflow = ""; if (previousFocus) previousFocus.focus(); }
 
   document.addEventListener("click", function (e) {
-    var fig = e.target.closest(".rows figure");
-    if (fig) {
+    var fig = e.target.closest(".rows figure, .selected-grid figure");
+    if (fig && !e.target.closest("a")) {
       var art = fig.closest("[data-project]");
       if (art) openLb(art.getAttribute("data-project"), +fig.getAttribute("data-i"));
       return;
@@ -931,6 +1082,7 @@ const VIDEOS = [
     burger.setAttribute("aria-expanded", open ? "true" : "false");
   });
 
+  document.querySelector(".skip").addEventListener("click", function(e) { e.preventDefault(); main.focus(); main.scrollIntoView(); });
   window.addEventListener("hashchange", route);
   lb.hidden = true;
   chrome();

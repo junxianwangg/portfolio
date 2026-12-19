@@ -202,14 +202,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .cv ul{list-style:none;margin:0 0 34px;padding:0;border-top:1px solid var(--hair)}
 .cv li{padding:11px 0;border-bottom:1px solid var(--hair);font-size:15.5px;line-height:1.45;color:#3a3a37}
 
-/* ---------- contact ---------- */
-.contact{padding:clamp(60px,14vw,180px) var(--gut)}
-.contact a.big{
-  font-family:var(--serif);font-weight:300;font-size:clamp(26px,5vw,64px);
-  display:inline-block;margin-bottom:16px;border-bottom:1px solid var(--hair);
-}
-.contact a.big:hover{border-bottom-color:var(--ink)}
-
 /* ---------- footer ---------- */
 .foot{padding:40px var(--gut) 60px;border-top:1px solid var(--hair);margin-top:60px}
 .foot p{margin:0;font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--muted)}
@@ -328,7 +320,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <a href="#/photographs" data-nav="photographs"></a>
     <a href="#/video" data-nav="video"></a>
     <a href="#/about" data-nav="about"></a>
-    <a href="#/contact" data-nav="contact"></a>
   </nav>
 </header>
 
@@ -388,6 +379,7 @@ const SITE = {
     {
       heading: "Awards",
       items: [
+        "2026: Dorothea Lange Fellowship",
         "2026: LensCulture Street Photography Awards — Editor’s Pick",
         "2026: Street Macadam Awards — Editor’s Pick",
         "2025: LensCulture Street Photography Awards — Editor’s Pick",
@@ -627,8 +619,7 @@ const SELECTED = [
     journalism:  "Photojournalism",
     reporting:   "Reporting",
     video:       "Video",
-    about:       "About",
-    contact:     "Contact"
+    about:       "About"
   };
 
   var main    = document.getElementById("main");
@@ -685,7 +676,7 @@ const SELECTED = [
   function chrome() {
     navName.textContent = SITE.name;
     footTxt.textContent = SITE.footer;
-    ["selected", "journalism", "reporting", "photographs", "video", "about", "contact"].forEach(function (k) {
+    ["selected", "journalism", "reporting", "photographs", "video", "about"].forEach(function (k) {
       document.querySelector('[data-nav="' + k + '"]').textContent = UI[k];
     });
   }
@@ -987,18 +978,12 @@ const SELECTED = [
            '</div>';
   }
 
-  function pageContact() {
-    return '<div class="contact">' +
-      '<a class="big" href="mailto:' + esc(SITE.email) + '">' + esc(SITE.email) + '</a><br>' +
-      '<a class="big" href="' + esc(SITE.instagram) + '" target="_blank" rel="noopener">Instagram</a>' +
-    '</div>';
-  }
-
   /* ---------- router ---------- */
   function route() {
     var h = location.hash.replace(/^#\/?/, "");
     var parts = h.split("/").filter(Boolean);
     var page = parts[0] || "selected";
+    if (page === "contact") page = "about"; /* keep old bookmarks usable */
     if (page === "work") page = "selected";      /* old links keep working */
 
     stopCarousels();
@@ -1009,7 +994,6 @@ const SELECTED = [
     else if (page === "singles") main.innerHTML = pageSingles();
     else if (page === "video")   main.innerHTML = pageVideo();
     else if (page === "about")   main.innerHTML = pageAbout();
-    else if (page === "contact") main.innerHTML = pageContact();
     else if (COLS[page] && parts[1]) main.innerHTML = pageProject(page, parts[1]);
     else if (COLS[page])         main.innerHTML = pageWork(page);
     else { page = "selected"; main.innerHTML = pageSelected(); }
@@ -1017,7 +1001,7 @@ const SELECTED = [
     /* which nav item lights up: project + singles both live under Photographs */
     var navKey = (page === "project" || page === "singles") ? "photographs" : page;
 
-    ["selected", "journalism", "reporting", "photographs", "video", "about", "contact"].forEach(function (k) {
+    ["selected", "journalism", "reporting", "photographs", "video", "about"].forEach(function (k) {
       var a = document.querySelector('[data-nav="' + k + '"]');
       if (k === navKey) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
